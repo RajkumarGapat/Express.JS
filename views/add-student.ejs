@@ -1,0 +1,24 @@
+<!-- This is the EJS template for adding a new student in the school database in MongoDB & used in the /add route in showMongoDBDataInUI.js -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Students</title>
+</head>
+
+<body>
+    <form method="POST" action="/add-student">
+        <input type="text" name="name" placeholder="Enter students name">
+        <br><br>
+        <input type="number" name="age" placeholder="Enter students age">
+        <br><br>
+        <input type="text" name="email" placeholder="Enter students email">
+        <br><br>
+        <button type="submit">Add New Student</button>
+    </form>
+</body>
+
+</html>

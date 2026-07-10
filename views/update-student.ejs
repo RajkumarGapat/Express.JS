@@ -1,0 +1,26 @@
+<!-- This file is used to render the update student form and used to update the student data in the MongoDB database used in showMongoDBDataInUI.js -->
+
+<!-- This is the EJS template for adding a new student in the school database in MongoDB & used in the /add route in showMongoDBDataInUI.js -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Students</title>
+</head>
+
+<body>
+    <form method="POST" action="/ui/update/<%= result._id%>">
+        <input type="text" name="name" value="<%= result.name %>" placeholder="Enter students name">
+        <br><br>
+        <input type="number" name="age" value="<%= result.age %>" placeholder="Enter students age">
+        <br><br>
+        <input type="text" name="email" value="<%= result.email %>" placeholder="Enter students email">
+        <br><br>
+        <button type="submit">Update Student</button>
+    </form>
+</body>
+
+</html>
